@@ -34,4 +34,6 @@ npm test
 npm run build
 ```
 
+GitHub Actions runs these checks on pull requests targeting `main` and after updates to `main`.
+
 For interface changes, check the affected flow in Hindi and English. For hiring changes, check the relevant steps as both a worker and an employer. A pull request description should explain the problem, summarize the change and list the checks run. For a bug report, include the steps to reproduce it, the expected result and the result you saw.
