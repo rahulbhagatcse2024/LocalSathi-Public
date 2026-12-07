@@ -20,4 +20,12 @@ npm test
 npm run build
 ```
 
-Workshop photograph by [Mikhail Nilov on Pexels](https://www.pexels.com/photo/a-machine-in-a-workshop-9242202/).
+## Contributing
+
+The [contributor guide](CONTRIBUTING.md) explains how to find the relevant code and verify a change.
+
+## License
+
+The original LocalSathi source code and documentation in this repository are available under the [MIT License](LICENSE).
+
+Files in `public/` are outside this license grant. The workshop photograph is by [Mikhail Nilov on Pexels](https://www.pexels.com/photo/a-machine-in-a-workshop-9242202/) and is subject to the [Pexels license](https://www.pexels.com/license/). The LocalSathi logo and support artwork are reserved. The Google sign-in mark belongs to Google. Dependencies are distributed under their respective licenses.
